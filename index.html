@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Ghaida Meshal Al-Lahyani — Computer Science Specialist</title>
-<meta name="description" content="Ghaida Meshal Al-Lahyani — Computer Science Graduate, First-Class Honors. Master's Degree completed, pending defense. Former Digital Solutions Specialist at the Public Prosecution Enterprise Transformation Program."/>
-<meta property="og:title" content="Ghaida Meshal Al-Lahyani — Digital Solutions Specialist"/>
+<title>Ghaida Meshal Allahyani — Full Stack Developer</title>
+<meta name="description" content="Ghaida Meshal Allahyani — Full Stack Developer combining AI and web applications. M.Sc. in Computer Science, Taif University; B.Sc. with First-Class Honors, Umm Al-Qura University."/>
+<meta property="og:title" content="Ghaida Meshal Allahyani — Full Stack Developer"/>
 <meta property="og:description" content="Transforming ideas into impactful digital solutions through technology, research, and professional execution."/>
 <meta property="og:type" content="website"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -652,6 +652,8 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
 /* ═══════════════════════════════════════
    RESPONSIVE
 ═══════════════════════════════════════ */
+body.ar .proj-tag.en-text,body.en .proj-tag.ar-text{display:none!important}
+body.ar footer,body.ar footer p,body.ar footer span{text-align:center!important}
 @media(max-width:960px){
   .hero-wrap{grid-template-columns:1fr;padding-top:7rem}
   .hero-card{display:none}
@@ -669,6 +671,11 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
   .why-grid{grid-template-columns:1fr}
   .hero-name{font-size:clamp(2.5rem,8vw,3.5rem)}
   .exp-grid{gap:1px}
+  .hero-role{flex-wrap:wrap;row-gap:0.3rem}
+  .hero-role-bar{display:none}
+  .hero-role-sub{flex-basis:100%}
+  .hero-role-text{white-space:nowrap}
+  .scroll-hint{display:none}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
@@ -684,7 +691,7 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
 ══════════════════════════════════ -->
 <nav id="nav">
   <div class="nav-brand">
-    <span class="en-text">G<span>.</span>M. Al-Lahyani</span>
+    <span class="en-text">G<span>.</span>M. Allahyani</span>
     <span class="ar-text">غ<span>.</span> م. اللحياني</span>
   </div>
   <div class="nav-controls">
@@ -746,17 +753,17 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
       </div>
 
       <h1 class="hero-name">
-        <span class="en-text">Ghaida Meshal<br><span class="line2">Al-Lahyani</span></span>
+        <span class="en-text">Ghaida Meshal<br><span class="line2">Allahyani</span></span>
         <span class="ar-text">غيداء مشعل<br><span class="line2">اللحياني</span></span>
       </h1>
 
       <!-- Professional Role Identity -->
       <div class="hero-role">
-        <span class="hero-role-text en-text">Digital Solutions Specialist</span>
-        <span class="hero-role-text ar-text">أخصائية حلول رقمية</span>
+        <span class="hero-role-text en-text">Full Stack Developer</span>
+        <span class="hero-role-text ar-text">مطوّرة Full Stack</span>
         <div class="hero-role-bar"></div>
-        <span class="hero-role-sub en-text">Computer Science Specialist · SCE</span>
-        <span class="hero-role-sub ar-text">أخصائية علوم الحاسب · الهيئة السعودية للمهندسين</span>
+        <span class="hero-role-sub en-text">AI &amp; Web Applications</span>
+        <span class="hero-role-sub ar-text">الذكاء الاصطناعي وتطبيقات الويب</span>
       </div>
 
       <div class="hero-creds">
@@ -767,8 +774,8 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
         </div>
         <div class="hero-cred-item">
           <div class="hero-cred-dot"></div>
-          <span class="en-text">Master's Degree — Completed, Pending Defense</span>
-          <span class="ar-text">ماجستير — أنهيت جميع المتطلبات، في انتظار المناقشة</span>
+          <span class="en-text">M.Sc. Computer Science — Taif University</span>
+          <span class="ar-text">ماجستير علوم الحاسب — جامعة الطائف</span>
         </div>
       </div>
 
@@ -798,11 +805,11 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
       </div>
       <div class="card-stat">
         <div class="card-stat-num">M.Sc.</div>
-        <div class="card-stat-label"><span class="en-text">Master's — Completed, Pending Defense</span><span class="ar-text">ماجستير — في انتظار المناقشة</span></div>
+        <div class="card-stat-label"><span class="en-text">Computer Science — Taif University</span><span class="ar-text">علوم الحاسب — جامعة الطائف</span></div>
       </div>
       <div class="card-stat">
-        <div class="card-stat-num" style="font-size:1.2rem;line-height:1.2">Digital<br>Solutions</div>
-        <div class="card-stat-label"><span class="en-text">Specialist — Enterprise Transformation</span><span class="ar-text">أخصائية — التحول المؤسسي</span></div>
+        <div class="card-stat-num" style="font-size:1.2rem;line-height:1.2">Full<br>Stack</div>
+        <div class="card-stat-label"><span class="en-text">Developer — AI &amp; Web Applications</span><span class="ar-text">مطوّرة — الذكاء الاصطناعي وتطبيقات الويب</span></div>
       </div>
     </div>
   </div>
@@ -831,7 +838,7 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
           </p>
           <div class="about-badge">
             <span class="badge-main">2026</span>
-            <span class="badge-sub"><span class="en-text">Pending Defense</span><span class="ar-text">في انتظار المناقشة</span></span>
+            <span class="badge-sub"><span class="en-text">M.Sc. Computer Science</span><span class="ar-text">ماجستير علوم الحاسب</span></span>
           </div>
         </div>
       </div>
@@ -850,8 +857,8 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
           <p class="en-text">I hold a Bachelor of Computer Science from Umm Al-Qura University, graduating with First-Class Honors — a distinction that reflects both academic rigor and a commitment to depth and precision in every undertaking.</p>
           <p class="ar-text">حاصلة على بكالوريوس علوم الحاسب من جامعة أم القرى بمرتبة الشرف الأولى — تمييز يعكس الصرامة الأكاديمية والالتزام بالدقة والعمق في كل ما أقوم به.</p>
 
-          <p class="en-text">I have completed all requirements for my Master's degree and am awaiting my thesis defense. Previously, I contributed to the Enterprise Transformation Program at the Public Prosecution — producing high-quality digital and institutional deliverables across multiple domains.</p>
-          <p class="ar-text">أنهيت جميع متطلبات الماجستير وأنتظر مناقشة الرسالة. سبق لي المساهمة في برنامج التحول المؤسسي بالنيابة العامة، من خلال إنتاج مخرجات رقمية ومؤسسية عالية الجودة في مجالات متعددة.</p>
+          <p class="en-text">I hold a Master's degree in Computer Science from Taif University. Previously, I contributed to the Enterprise Transformation Program at the Public Prosecution — producing high-quality digital and institutional deliverables across multiple domains.</p>
+          <p class="ar-text">حاصلة على الماجستير في علوم الحاسب من جامعة الطائف. وسبق لي المساهمة في برنامج التحول المؤسسي بالنيابة العامة، من خلال إنتاج مخرجات رقمية ومؤسسية عالية الجودة في مجالات متعددة.</p>
 
           <p class="en-text">I combine analytical thinking, meticulous attention to detail, and professional execution — enabling me to translate complex requirements into precise, polished results.</p>
           <p class="ar-text">أجمع بين التفكير التحليلي والاهتمام الدقيق بالتفاصيل والتنفيذ الاحترافي — مما يمكّنني من ترجمة المتطلبات المعقدة إلى نتائج دقيقة ومصقولة.</p>
@@ -969,13 +976,13 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
           <span class="ar-text">مشروع تخرج البكالوريوس · جامعة أم القرى</span>
         </p>
         <p>
-          <span class="en-text">A software solution analyzing user data to support psychologists in digital diagnosis, combining structured data handling with a clinically-informed user interface.</span>
-          <span class="ar-text">حل برمجي يحلل بيانات المستخدم لدعم الأخصائيين النفسيين في التشخيص الرقمي، يجمع بين معالجة بيانات منظمة وواجهة مستخدم مبنية على أساس إكلينيكي.</span>
+          <span class="en-text">An Arabic intelligent diagnosis assistant that supports psychologists using deep learning; a CNN model reached 96.74% accuracy. Published as "An Arabic Intelligent Diagnosis Assistant for Psychologists using Deep Learning."</span>
+          <span class="ar-text">مساعد تشخيص ذكي باللغة العربية يدعم الأخصائيين النفسيين باستخدام التعلم العميق، وحقق نموذج CNN دقة 96.74%. نُشر كبحث علمي في مجلة IJACSA.</span>
         </p>
         <div class="proj-highlight">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
-          <span class="en-text">1st Place — "Three-Minute Project" Competition · Published by SAI</span>
-          <span class="ar-text">المركز الأول — مسابقة "مشروع الثلاث دقائق" · منشور من قبل SAI</span>
+          <span class="en-text">1st Place — "Three-Minute Project" Competition · <a href="https://dx.doi.org/10.14569/IJACSA.2023.0140634" target="_blank" rel="noopener" style="text-decoration:underline">Published in IJACSA (2023)</a></span>
+          <span class="ar-text">المركز الأول — مسابقة "مشروع الثلاث دقائق" · <a href="https://dx.doi.org/10.14569/IJACSA.2023.0140634" target="_blank" rel="noopener" style="text-decoration:underline">بحث منشور في مجلة IJACSA (2023)</a></span>
         </div>
       </div>
 
@@ -1140,7 +1147,7 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
         <div class="ms-card">
           <span class="ms-label">
             <span class="en-text">Academic Status · 2026</span>
-            <span class="ar-text">الوضع الأكاديمي الحالي · 2025</span>
+            <span class="ar-text">الوضع الأكاديمي · 2026</span>
           </span>
           <p class="ms-title">
             <span class="en-text">Master's Degree<br>in Computer Science</span>
@@ -1148,15 +1155,15 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
           </p>
           <p class="ms-subtitle">
             <span class="en-text">Completed advanced academic research in artificial intelligence, intelligent systems, and applied computing, with a strong focus on practical contribution and real-world relevance.</span>
-            <span class="ar-text">أُواصل البحث الأكاديمي في الذكاء الاصطناعي والأنظمة الذكية والحوسبة التطبيقية، مع تركيز على المساهمة العملية والأثر الواقعي.</span>
+            <span class="ar-text">أجريت بحثاً أكاديمياً متقدماً في الذكاء الاصطناعي والأنظمة الذكية والحوسبة التطبيقية، مع تركيز على المساهمة العملية والأثر الواقعي.</span>
           </p>
           <div class="ms-graduation">
             <div class="ms-graduation-icon">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
             </div>
             <p class="ms-graduation-txt">
-              <span class="en-text"><strong style="color:rgba(255,255,255,0.9)">Completed — Pending Defense</strong><br>Taif University</span>
-              <span class="ar-text"><strong style="color:rgba(255,255,255,0.9)">أنهيت المتطلبات — في انتظار المناقشة</strong><br>جامعة الطائف</span>
+              <span class="en-text"><strong style="color:rgba(255,255,255,0.9)">M.Sc. Computer Science</strong><br>Taif University</span>
+              <span class="ar-text"><strong style="color:rgba(255,255,255,0.9)">ماجستير علوم الحاسب</strong><br>جامعة الطائف</span>
             </p>
           </div>
         </div>
@@ -1283,8 +1290,8 @@ footer{background:var(--ink);padding:3rem 2.5rem;text-align:center}
     <span class="ar-text">"لنبنِ معًا شيئًا <span>ذا معنى</span>."</span>
   </p>
   <p class="foot-copy">
-    <span class="en-text">© 2026 Ghaida Meshal Al-Lahyani · Digital Solutions Specialist · Saudi Arabia</span>
-    <span class="ar-text">© 2025 غيداء مشعل اللحياني · أخصائية حلول رقمية · المملكة العربية السعودية</span>
+    <span class="en-text">© 2026 Ghaida Meshal Allahyani · Full Stack Developer · Saudi Arabia</span>
+    <span class="ar-text">© 2026 غيداء مشعل اللحياني · مطوّرة Full Stack · المملكة العربية السعودية</span>
   </p>
 </footer>
 
